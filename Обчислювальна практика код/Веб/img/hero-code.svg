@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="title desc">
+    <title id="title">Барокова ілюстрація веброзробки</title>
+    <desc id="desc">Ноутбук із кодом на фоні декоративної золотої рами.</desc>
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fff6e8"/>
+            <stop offset="0.48" stop-color="#ead3a3"/>
+            <stop offset="1" stop-color="#7b1f37"/>
+        </linearGradient>
+        <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#182326"/>
+            <stop offset="1" stop-color="#0f5a50"/>
+        </linearGradient>
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#2b1515" flood-opacity="0.28"/>
+        </filter>
+    </defs>
+
+    <rect width="720" height="540" fill="url(#bg)"/>
+    <path d="M88 70c54 10 74-46 120-20 34 19 17 68 58 82 37 13 58-26 94-6 33 19 20 62 58 75 44 15 70-42 116-15 37 22 15 76 64 94 28 11 51-1 73-20v196H50V98c10-14 22-23 38-28z" fill="#fffaf2" opacity=".34"/>
+
+    <g fill="none" stroke="#b8872e" stroke-width="8" opacity=".9">
+        <rect x="40" y="38" width="640" height="464" rx="8"/>
+        <rect x="62" y="60" width="596" height="420" rx="6" stroke-width="3"/>
+        <path d="M88 96c38-6 58-26 70-58M632 96c-38-6-58-26-70-58M88 444c38 6 58 26 70 58M632 444c-38 6-58 26-70 58"/>
+        <path d="M114 270c-30-20-30-50 0-70M606 270c30-20 30-50 0-70" stroke-width="5"/>
+    </g>
+
+    <g filter="url(#shadow)">
+        <rect x="150" y="155" width="420" height="252" rx="18" fill="#271d20"/>
+        <rect x="172" y="178" width="376" height="206" rx="10" fill="url(#screen)"/>
+        <rect x="118" y="405" width="484" height="32" rx="10" fill="#3b2d31"/>
+        <rect x="264" y="414" width="192" height="10" rx="5" fill="#b8872e"/>
+    </g>
+
+    <g font-family="Consolas, monospace" font-size="22" font-weight="700">
+        <text x="210" y="226" fill="#e5c16e">&lt;section class="hero"&gt;</text>
+        <text x="228" y="268" fill="#fffaf2">const idea = "portfolio";</text>
+        <text x="228" y="310" fill="#79d4c6">design.makeBeautiful();</text>
+        <text x="210" y="352" fill="#e5c16e">&lt;/section&gt;</text>
+    </g>
+
+    <g fill="#b8872e">
+        <circle cx="112" cy="112" r="10"/>
+        <circle cx="608" cy="112" r="10"/>
+        <circle cx="112" cy="428" r="10"/>
+        <circle cx="608" cy="428" r="10"/>
+    </g>
+</svg>

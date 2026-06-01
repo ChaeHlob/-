@@ -1,0 +1,37 @@
+{
+  "Students": [
+    {
+      "Id": "57a65f9b-ec1a-4e1a-9965-b83ffa17aed2",
+      "Name": "\u0420\u0430\u0433\u043D\u0456\u0442\u0430 \u0412\u0430\u0441\u0438\u043B\u0456\u0432\u043D\u0430",
+      "ContactInfo": "ragnita@mail.com",
+      "RegisteredLessonIds": [
+        "8bffffeb-2b63-4c17-ab7e-92d93202b675"
+      ]
+    }
+  ],
+  "Teachers": [
+    {
+      "Id": "c960beea-7a3a-4d47-829b-0c3f6d95ad6b",
+      "Name": "\u0406\u043D\u043E\u043A\u0435\u043D\u0442\u0456\u0439 \u041F\u043B\u0430\u0442\u043E\u043D\u043E\u0432\u0438\u0447",
+      "ContactInfo": "inoktiy@univ.edu",
+      "RegisteredLessonIds": [
+        "8bffffeb-2b63-4c17-ab7e-92d93202b675"
+      ]
+    }
+  ],
+  "Lessons": [
+    {
+      "Id": "8bffffeb-2b63-4c17-ab7e-92d93202b675",
+      "Title": "\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F C#",
+      "Day": 1,
+      "StartTime": "09:00:00",
+      "EndTime": "10:30:00",
+      "Location": "\u0410\u0443\u0434\u0438\u0442\u043E\u0440\u0456\u044F 501 (\u041E\u043D\u043E\u0432\u043B\u0435\u043D\u043E)",
+      "Category": 3,
+      "TeacherId": "c960beea-7a3a-4d47-829b-0c3f6d95ad6b",
+      "StudentIds": [
+        "57a65f9b-ec1a-4e1a-9965-b83ffa17aed2"
+      ]
+    }
+  ]
+}
